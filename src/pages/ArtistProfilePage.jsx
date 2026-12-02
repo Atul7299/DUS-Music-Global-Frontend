@@ -4,6 +4,7 @@ import { ArrowLeft, Music, Youtube, Instagram, Disc, Play, Calendar } from 'luci
 import SEO from '../components/SEO';
 import { publicService } from '../services/publicService';
 import { resolveMediaUrl } from '../services/api';
+import { DEFAULT_ARTISTS, DEFAULT_SONGS } from '../data/fallbackSiteData';
 
 export default function ArtistProfilePage() {
   const { slug } = useParams();
@@ -18,10 +19,27 @@ export default function ArtistProfilePage() {
     publicService
       .getArtistBySlug(slug)
       .then((res) => {
-        setArtist(res.artist);
-        setSongs(res.songs || []);
+        if (res && typeof res === 'object' && res.artist) {
+          setArtist(res.artist);
+          setSongs(res.songs || []);
+          return;
+        }
+        throw new Error('Invalid API response');
       })
-      .catch(() => setError('Artist profile could not be found.'))
+      .catch((err) => {
+        const isBackendNotFound =
+          err?.response?.status === 404 &&
+          err.response?.headers?.['content-type']?.includes('application/json');
+        const fallbackArtist = !isBackendNotFound
+          ? DEFAULT_ARTISTS.find((a) => a.slug === slug)
+          : null;
+        if (fallbackArtist) {
+          setArtist(fallbackArtist);
+          setSongs(DEFAULT_SONGS.filter((s) => s.artistId === fallbackArtist._id));
+        } else {
+          setError('Artist profile could not be found.');
+        }
+      })
       .finally(() => setLoading(false));
   }, [slug]);
 

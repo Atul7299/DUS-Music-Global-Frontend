@@ -10,6 +10,7 @@ import ReleasesPage from './pages/ReleasesPage';
 import ShortsPage from './pages/ShortsPage';
 import ArtistsPage from './pages/ArtistsPage';
 import ArtistProfilePage from './pages/ArtistProfilePage';
+import BhaktiSagarPage from './pages/BhaktiSagarPage';
 import VideosPage from './pages/VideosPage';
 import ServicesPage from './pages/ServicesPage';
 import AboutPage from './pages/AboutPage';
@@ -26,6 +27,7 @@ import AdminServicesPage from './admin/AdminServicesPage';
 import AdminSubmissionsPage from './admin/AdminSubmissionsPage';
 import AdminMediaPage from './admin/AdminMediaPage';
 import AdminSeoPage from './admin/AdminSeoPage';
+import AdminBhajansPage from './admin/AdminBhajansPage';
 
 export default function App() {
   return (
@@ -40,6 +42,7 @@ export default function App() {
               <Route path="/shorts" element={<ShortsPage />} />
               <Route path="/artists" element={<ArtistsPage />} />
               <Route path="/artists/:slug" element={<ArtistProfilePage />} />
+              <Route path="/bhakti-sagar" element={<BhaktiSagarPage />} />
               <Route path="/videos" element={<VideosPage />} />
               <Route path="/services" element={<ServicesPage />} />
               <Route path="/about" element={<AboutPage />} />
@@ -66,6 +69,7 @@ export default function App() {
               <Route path="services" element={<AdminServicesPage />} />
               <Route path="submissions" element={<AdminSubmissionsPage />} />
               <Route path="media" element={<AdminMediaPage />} />
+              <Route path="bhakti-sagar" element={<AdminBhajansPage />} />
               <Route path="seo" element={<AdminSeoPage />} />
             </Route>
 

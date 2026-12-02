@@ -45,8 +45,8 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
-                <Link to="/artists" className="hover:text-violet-300 transition">
-                  Featured Artists
+                <Link to="/bhakti-sagar" className="hover:text-violet-300 transition">
+                  DUS Bhakti Sagar
                 </Link>
               </li>
               <li>

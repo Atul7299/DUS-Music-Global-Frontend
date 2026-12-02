@@ -7,7 +7,7 @@ const NAV_LINKS = [
   { label: 'Home', to: '/' },
   { label: 'Releases', to: '/releases' },
   { label: 'Shorts', to: '/shorts' },
-  { label: 'Artists', to: '/artists' },
+  { label: 'DUS Bhakti Sagar', to: '/bhakti-sagar' },
   { label: 'Videos', to: '/videos' },
   { label: 'Services', to: '/services' },
   { label: 'About', to: '/about' },
@@ -46,13 +46,13 @@ export default function Navbar() {
           <BrandLogo variant="white" className="h-10 sm:h-11 w-auto transition-transform duration-300 group-hover:scale-105" />
         </Link>
 
-        <nav className="hidden lg:flex items-center gap-1" aria-label="Main navigation">
+        <nav className="hidden lg:flex items-center gap-0.5 xl:gap-1 shrink-0" aria-label="Main navigation">
           {NAV_LINKS.map((item) => (
             <NavLink
               key={item.to}
               to={item.to}
               className={({ isActive }) =>
-                `px-3.5 py-2 rounded-full text-sm font-medium tracking-wide transition-all ${
+                `px-2.5 xl:px-3.5 py-2 rounded-full text-sm font-medium tracking-wide whitespace-nowrap transition-all ${
                   isActive
                     ? 'text-white bg-violet-600/25 border border-violet-400/40 shadow-[0_0_20px_rgba(139,92,246,0.3)]'
                     : 'text-zinc-300 hover:text-white hover:bg-white/5'
@@ -64,19 +64,19 @@ export default function Navbar() {
           ))}
         </nav>
 
-        <div className="hidden lg:flex items-center gap-3">
+        <div className="hidden lg:flex items-center gap-2.5 xl:gap-3 shrink-0">
           <a
             href="tel:+917052657987"
-            className="inline-flex items-center gap-2 px-3.5 py-2 rounded-full text-xs font-medium text-zinc-200 border border-white/10 hover:border-violet-400/50 hover:text-white transition"
+            className="inline-flex items-center gap-2 px-3 xl:px-3.5 py-2 rounded-full text-xs font-medium text-zinc-200 border border-white/10 hover:border-violet-400/50 hover:text-white whitespace-nowrap transition"
           >
-            <PhoneCall className="w-3.5 h-3.5 text-violet-400" />
+            <PhoneCall className="w-3.5 h-3.5 text-violet-400 shrink-0" />
             +91 7052657987
           </a>
           <Link
             to="/distribute"
-            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-sm font-semibold bg-gradient-to-r from-violet-600 to-fuchsia-600 hover:from-violet-500 hover:to-fuchsia-500 text-white shadow-glow transition-all"
+            className="inline-flex items-center gap-2 px-4 xl:px-5 py-2.5 rounded-full text-sm font-semibold bg-gradient-to-r from-violet-600 to-fuchsia-600 hover:from-violet-500 hover:to-fuchsia-500 text-white shadow-glow whitespace-nowrap transition-all"
           >
-            <Disc3 className="w-4 h-4" />
+            <Disc3 className="w-4 h-4 shrink-0" />
             Distribute Music
           </Link>
         </div>

@@ -211,21 +211,35 @@ export default function HeroSlider() {
             {[
               { label: 'Music Shorts', sub: '9:16 Reels', icon: Flame, href: '#trending-shorts' },
               { label: 'New Releases', sub: 'Audio & DSPs', icon: Disc3, href: '#latest-releases' },
-              { label: 'Artist Roster', sub: 'Profiles', icon: Users, href: '#featured-artists' },
+              { label: 'Bhakti Sagar', sub: 'All Bhajans', icon: Users, href: '/bhakti-sagar', isRoute: true },
               { label: 'Studio Craft', sub: '6 Services', icon: Mic2, href: '#services' },
-            ].map((pill) => (
-              <a
-                key={pill.label}
-                href={pill.href}
-                className="group px-3 py-2 sm:px-3 sm:py-2.5 rounded-2xl bg-black/50 hover:bg-violet-600/25 border border-white/10 hover:border-violet-400/50 backdrop-blur-md transition flex items-center gap-2"
-              >
-                <pill.icon className="w-4 h-4 text-violet-400 shrink-0 group-hover:scale-110 transition-transform" />
-                <div className="min-w-0">
-                  <p className="text-xs font-semibold text-white truncate">{pill.label}</p>
-                  <p className="text-[10px] text-zinc-400 truncate">{pill.sub}</p>
-                </div>
-              </a>
-            ))}
+            ].map((pill) =>
+              pill.isRoute ? (
+                <Link
+                  key={pill.label}
+                  to={pill.href}
+                  className="group px-3 py-2 sm:px-3 sm:py-2.5 rounded-2xl bg-black/50 hover:bg-violet-600/25 border border-white/10 hover:border-violet-400/50 backdrop-blur-md transition flex items-center gap-2"
+                >
+                  <pill.icon className="w-4 h-4 text-violet-400 shrink-0 group-hover:scale-110 transition-transform" />
+                  <div className="min-w-0">
+                    <p className="text-xs font-semibold text-white truncate">{pill.label}</p>
+                    <p className="text-[10px] text-zinc-400 truncate">{pill.sub}</p>
+                  </div>
+                </Link>
+              ) : (
+                <a
+                  key={pill.label}
+                  href={pill.href}
+                  className="group px-3 py-2 sm:px-3 sm:py-2.5 rounded-2xl bg-black/50 hover:bg-violet-600/25 border border-white/10 hover:border-violet-400/50 backdrop-blur-md transition flex items-center gap-2"
+                >
+                  <pill.icon className="w-4 h-4 text-violet-400 shrink-0 group-hover:scale-110 transition-transform" />
+                  <div className="min-w-0">
+                    <p className="text-xs font-semibold text-white truncate">{pill.label}</p>
+                    <p className="text-[10px] text-zinc-400 truncate">{pill.sub}</p>
+                  </div>
+                </a>
+              )
+            )}
           </div>
         </div>
 

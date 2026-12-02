@@ -25,6 +25,7 @@ export function SiteDataProvider({ children }) {
           artists: home.artists || [],
           services: home.services || [],
           videos: home.videos || [],
+          bhajans: home.bhajans || [],
         });
       }
     } catch (err) {

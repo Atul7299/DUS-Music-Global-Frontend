@@ -35,6 +35,7 @@ export default function AdminDashboardPage() {
   const counts = stats?.counts || {};
   const cards = [
     { label: 'Artists', value: counts.artists ?? 0, icon: Users, to: '/admin/artists' },
+    { label: 'DUS Bhakti Sagar', value: counts.bhajans ?? 0, icon: Music, to: '/admin/bhakti-sagar' },
     { label: 'Songs', value: counts.songs ?? 0, icon: Music, to: '/admin/catalog' },
     { label: 'Albums', value: counts.albums ?? 0, icon: Disc3, to: '/admin/catalog' },
     { label: 'Music Shorts', value: counts.shorts ?? 0, icon: Flame, to: '/admin/media-videos' },

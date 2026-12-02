@@ -1,5 +1,5 @@
 import { useState, useMemo } from 'react';
-import { Search, Disc3, Youtube, Music2, Calendar } from 'lucide-react';
+import { Search, Disc3, Youtube, Music2 } from 'lucide-react';
 import SEO from '../components/SEO';
 import LatestReleases from '../components/LatestReleases';
 import { useSiteData } from '../hooks/useSiteData';
@@ -32,7 +32,7 @@ export default function ReleasesPage() {
     <div className="pt-28 pb-20 min-h-screen bg-[#07070b]">
       <SEO
         title="Music Releases & Albums | DUS Global Music"
-        description="Explore the latest singles, EPs, and demo releases from DUS Global Music."
+        description="Explore the latest singles, EPs, and curated tracks on YouTube and Spotify from DUS Global Music."
       />
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-14">
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6">
@@ -44,7 +44,7 @@ export default function ReleasesPage() {
               MUSIC RELEASES
             </h1>
             <p className="text-zinc-400 mt-2 max-w-xl">
-              Stream sample tracks, albums, and upcoming catalog entries managed by DUS Global Music.
+              Stream tracks directly in the smart player or open on YouTube and Spotify.
             </p>
           </div>
 
@@ -74,56 +74,12 @@ export default function ReleasesPage() {
           </div>
         </div>
 
-        {/* Filtered Singles Grid */}
-        {query || genre !== 'All' ? (
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-            {filteredSongs.map((song) => (
-              <div key={song._id} className="glass-card rounded-3xl overflow-hidden flex flex-col">
-                <img
-                  src={resolveMediaUrl(song.artwork)}
-                  alt={song.title}
-                  className="aspect-square w-full object-cover"
-                />
-                <div className="p-6 space-y-3">
-                  <h3 className="font-display text-xl font-bold text-white">{song.title}</h3>
-                  <p className="text-sm text-violet-300">{song.artistName}</p>
-                  <p className="text-xs text-zinc-400 flex items-center gap-1.5">
-                    <Calendar className="w-3.5 h-3.5" /> {song.releaseDate}
-                  </p>
-                  <div className="flex gap-2 pt-2">
-                    {song.youtubeUrl && (
-                      <a
-                        href={song.youtubeUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="inline-flex items-center gap-1 px-3 py-1.5 rounded-full text-xs bg-white/5 border border-white/10 hover:border-red-400/50"
-                      >
-                        <Youtube className="w-3.5 h-3.5 text-red-400" /> YouTube
-                      </a>
-                    )}
-                    {song.spotifyUrl && (
-                      <a
-                        href={song.spotifyUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="inline-flex items-center gap-1 px-3 py-1.5 rounded-full text-xs bg-white/5 border border-white/10 hover:border-emerald-400/50"
-                      >
-                        <Music2 className="w-3.5 h-3.5 text-emerald-400" /> Spotify
-                      </a>
-                    )}
-                  </div>
-                </div>
-              </div>
-            ))}
-            {filteredSongs.length === 0 && (
-              <p className="text-zinc-400 col-span-full py-12 text-center">
-                No releases matched your filter.
-              </p>
-            )}
-          </div>
-        ) : (
-          <LatestReleases limit={50} showViewAll={false} />
-        )}
+        <LatestReleases
+          limit={50}
+          showViewAll={false}
+          hideHeader
+          songsOverride={query || genre !== 'All' ? filteredSongs : null}
+        />
 
         {/* Albums / EPs */}
         {data.albums?.length > 0 && (
@@ -131,7 +87,7 @@ export default function ReleasesPage() {
             <div className="flex items-center gap-2">
               <Disc3 className="w-5 h-5 text-violet-400" />
               <h2 className="font-display text-2xl sm:text-3xl font-bold text-white">
-                ALBUMS & EPs (SAMPLE)
+                ALBUMS & EPs
               </h2>
             </div>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">

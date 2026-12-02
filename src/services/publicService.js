@@ -9,6 +9,7 @@ export const publicService = {
   getShorts: async () => (await api.get('/public/shorts')).data,
   getVideos: async () => (await api.get('/public/videos')).data,
   getServices: async () => (await api.get('/public/services')).data,
+  getBhajans: async () => (await api.get('/public/bhajans')).data,
   getSeo: async () => (await api.get('/public/seo')).data,
   submitEnquiry: async (payload) => (await api.post('/public/enquiries', payload)).data,
   submitDistribution: async (payload) => (await api.post('/public/distribution', payload)).data,

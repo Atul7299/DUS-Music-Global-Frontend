@@ -22,6 +22,7 @@ const ADMIN_NAV = [
   { label: 'Artists', to: '/admin/artists', icon: Users },
   { label: 'Songs & Albums', to: '/admin/catalog', icon: Music },
   { label: 'Shorts & Videos', to: '/admin/media-videos', icon: Film },
+  { label: 'DUS Bhakti Sagar', to: '/admin/bhakti-sagar', icon: Music },
   { label: 'Services', to: '/admin/services', icon: Briefcase },
   { label: 'Enquiries & Distribution', to: '/admin/submissions', icon: Inbox },
   { label: 'Media Library', to: '/admin/media', icon: ImageIcon },

@@ -15,6 +15,7 @@ import SEO from '../components/SEO';
 import { useSiteData } from '../hooks/useSiteData';
 import { resolveMediaUrl } from '../services/api';
 import { publicService } from '../services/publicService';
+import { DEFAULT_BHAJANS } from '../data/fallbackSiteData';
 import { extractYoutubeId } from '../utils/youtube';
 
 function extractSpotifyTrackId(url = '') {
@@ -38,8 +39,9 @@ const QUICK_CHIPS = [
 
 export default function BhaktiSagarPage() {
   const { data } = useSiteData();
-  const [fallbackBhajans, setFallbackBhajans] = useState([]);
-  const bhajans = (data.bhajans && data.bhajans.length > 0) ? data.bhajans : fallbackBhajans;
+  const [fallbackBhajans, setFallbackBhajans] = useState(DEFAULT_BHAJANS);
+  const bhajans =
+    data.bhajans && data.bhajans.length > 0 ? data.bhajans : fallbackBhajans;
   const playerRef = useRef(null);
 
   useEffect(() => {
@@ -47,7 +49,7 @@ export default function BhaktiSagarPage() {
       publicService
         .getBhajans()
         .then((res) => {
-          if (Array.isArray(res)) setFallbackBhajans(res);
+          if (Array.isArray(res) && res.length > 0) setFallbackBhajans(res);
         })
         .catch(() => {});
     }
@@ -108,7 +110,7 @@ export default function BhaktiSagarPage() {
   return (
     <div className="min-h-screen bg-[#07070b] pt-28 pb-20 relative overflow-hidden">
       <SEO
-        title="DUS Bhakti Sagar — Bhajans, Kirtan & Maharaj Ji | DUS Global Music"
+        title="DUS Bhakti Sagar — Bhajans, Kirtan & Maharaj Ji | DUS STUDIOS LTD"
         description="Search and listen to devotional bhajans by Pandit Pradeep Mishra Ji, Aniruddhacharya Ji Maharaj, Jaya Kishori Ji, Indresh Upadhyay Ji, Hariharan, Jubin Nautiyal, Pawan Singh, and Khesari Lal Yadav."
       />
 

@@ -6,8 +6,8 @@ export default function ServicesPage() {
   return (
     <div className="pt-20 min-h-screen bg-[#07070b]">
       <SEO
-        title="Music Label & Production Services | DUS Global Music"
-        description="Music distribution, artist management, music production, promotion, recording & mixing, and video production by DUS Global Music."
+        title="Music Label & Production Services | DUS STUDIOS LTD"
+        description="Music distribution, artist management, music production, promotion, recording & mixing, and video production by DUS STUDIOS LTD."
       />
       <ServicesSection />
       <section className="py-16 bg-[#07070b] border-t border-white/5">

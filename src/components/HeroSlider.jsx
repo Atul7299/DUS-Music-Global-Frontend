@@ -105,7 +105,7 @@ export default function HeroSlider() {
 
   return (
     <section
-      aria-label="DUS Global Music Featured Showcase"
+      aria-label="DUS STUDIOS LTD Featured Showcase"
       className="relative min-h-[760px] sm:min-h-[840px] lg:min-h-screen flex items-end lg:items-center overflow-hidden bg-[#06060b] pt-20 pb-3 lg:pb-8"
     >
       {/* 1. Ambient Electric Purple Stage Glows */}
@@ -147,13 +147,13 @@ export default function HeroSlider() {
       {/* 4. Main Foreground Container */}
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full pt-24 sm:pt-36 lg:pt-8 pb-2">
         <div className="max-w-xl lg:max-w-[560px] xl:max-w-xl space-y-3 sm:space-y-4 lg:space-y-5">
-          {/* DUS Global Music Brand Lockup */}
+          {/* DUS STUDIOS LTD Brand Lockup */}
           <div className="inline-flex flex-wrap items-center gap-3.5 px-4 py-2 rounded-2xl glass-card border border-violet-400/35 shadow-[0_0_28px_rgba(139,92,246,0.28)]">
             <BrandLogo variant="white" className="h-7 sm:h-8 w-auto" />
             <span className="h-4 w-px bg-white/20 hidden sm:block" />
             <span className="inline-flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-[0.2em] text-violet-300">
               <Sparkles className="w-3.5 h-3.5 text-fuchsia-400 shrink-0" />
-              {current.caption || 'DUS Global Music • Lucknow'}
+              {current.caption || 'DUS STUDIOS LTD • Lucknow'}
             </span>
           </div>
 

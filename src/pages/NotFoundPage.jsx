@@ -5,7 +5,7 @@ import SEO from '../components/SEO';
 export default function NotFoundPage() {
   return (
     <div className="min-h-screen bg-[#07070b] flex items-center justify-center px-4 pt-20">
-      <SEO title="404 — Page Not Found | DUS Global Music" />
+      <SEO title="404 — Page Not Found | DUS STUDIOS LTD" />
       <div className="glass-card rounded-3xl max-w-lg w-full p-10 text-center space-y-6 border border-violet-500/30">
         <div className="w-16 h-16 rounded-2xl bg-violet-600/20 border border-violet-400/40 flex items-center justify-center text-violet-300 mx-auto">
           <Disc3 className="w-8 h-8 animate-spin" style={{ animationDuration: '6s' }} />

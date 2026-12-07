@@ -6,8 +6,8 @@ export default function DistributionPage() {
   return (
     <div className="pt-28 pb-20 min-h-screen bg-[#07070b]">
       <SEO
-        title="Join Our Label & Music Distribution | DUS Global Music"
-        description="Submit your track for worldwide digital music distribution and A&R review with DUS Global Music."
+        title="Join Our Label & Music Distribution | DUS STUDIOS LTD"
+        description="Submit your track for worldwide digital music distribution and A&R review with DUS STUDIOS LTD."
       />
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
         <div className="lg:col-span-5 space-y-6">
@@ -18,7 +18,7 @@ export default function DistributionPage() {
             RELEASE YOUR SOUND TO THE WORLD.
           </h1>
           <p className="text-zinc-300 leading-relaxed">
-            Whether you are an independent vocalist, Bhojpuri or Hindi hitmaker, composer, or producer, submit your track to DUS Global Music for global DSP distribution, YouTube Content ID, and label production partnerships.
+            Whether you are an independent vocalist, Bhojpuri or Hindi hitmaker, composer, or producer, submit your track to DUS STUDIOS LTD for global DSP distribution, YouTube Content ID, and label production partnerships.
           </p>
 
           <div className="space-y-4 pt-2">

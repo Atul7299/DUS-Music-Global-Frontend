@@ -1,11 +1,10 @@
-import logoWhite from '../assets/dus-logo-white.webp';
-import logoDark from '../assets/dus-logo-dark.webp';
+import logo from '../assets/dus-studios-logo.png';
 
-export default function BrandLogo({ variant = 'white', className = 'h-10 w-auto', alt = 'DUS Global Music' }) {
-  const src = variant === 'dark' ? logoDark : logoWhite;
+export default function BrandLogo({ variant = 'white', className = 'h-10 w-auto', alt = 'DUS STUDIOS LTD' }) {
+  void variant;
   return (
     <img
-      src={src}
+      src={logo}
       alt={alt}
       className={`object-contain select-none ${className}`}
       decoding="async"

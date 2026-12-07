@@ -6,9 +6,9 @@ export default function SEO({ title, description, image, keywords }) {
   const seo = data.seo || {};
 
   useSEO({
-    title: title || seo.siteTitle || 'DUS Global Music — YOUR MUSIC. OUR WORLD.',
+    title: title || seo.siteTitle || 'DUS STUDIOS LTD — YOUR MUSIC. OUR WORLD.',
     description: description || seo.metaDescription,
-    image: image || seo.ogImage || '/dus-logo-original.png',
+    image: image || seo.ogImage || '/dus-studios-logo.png',
     keywords: keywords || seo.keywords,
     url: typeof window !== 'undefined' ? window.location.href : '',
   });

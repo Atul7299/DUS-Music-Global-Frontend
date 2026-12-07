@@ -69,7 +69,7 @@ export default function ArtistProfilePage() {
   return (
     <div className="min-h-screen bg-[#07070b] pb-20">
       <SEO
-        title={artist.seoTitle || `${artist.name} | DUS Global Music`}
+        title={artist.seoTitle || `${artist.name} | DUS STUDIOS LTD`}
         description={artist.seoDescription || artist.bio}
         image={resolveMediaUrl(artist.image)}
       />

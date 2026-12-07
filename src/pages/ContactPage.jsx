@@ -5,8 +5,8 @@ export default function ContactPage() {
   return (
     <div className="pt-20 min-h-screen bg-[#07070b]">
       <SEO
-        title="Contact DUS Global Music | Lucknow Studio & Enquiries"
-        description="Contact DUS Global Music at 37 Raghubar Enclave, Indira Nagar, Lucknow or call +91 7052657987."
+        title="Contact DUS STUDIOS LTD | Lucknow Studio & Enquiries"
+        description="Contact DUS STUDIOS LTD at 37 Raghubar Enclave, Indira Nagar, Lucknow or call +91 7052657987."
       />
       <ContactSection />
     </div>

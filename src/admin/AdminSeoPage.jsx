@@ -44,7 +44,7 @@ export default function AdminSeoPage() {
         {
           title: 'YOUR MUSIC. OUR WORLD.',
           subtitle: 'Discover the Sound. Create Your Legacy.',
-          caption: 'DUS Global Music',
+          caption: 'DUS STUDIOS LTD',
           image: '/images/hero-1.webp',
           ctaLabel: 'Explore Music',
           ctaLink: '/releases',

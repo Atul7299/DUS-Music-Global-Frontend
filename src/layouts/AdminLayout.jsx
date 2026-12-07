@@ -137,7 +137,7 @@ export default function AdminLayout() {
             <Menu className="w-5 h-5" />
           </button>
           <span className="text-xs text-zinc-400">
-            DUS Global Music • Content & Operations Portal
+            DUS STUDIOS LTD • Content & Operations Portal
           </span>
         </header>
 

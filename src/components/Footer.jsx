@@ -25,7 +25,7 @@ export default function Footer() {
               </p>
             </div>
             <p className="text-sm text-zinc-400 max-w-md leading-relaxed">
-              DUS Global Music is an independent music label and production house committed to crafting world-class audio, visual storytelling, and global digital distribution.
+              DUS STUDIOS LTD is an independent music label and production house committed to crafting world-class audio, visual storytelling, and global digital distribution.
             </p>
           </div>
 
@@ -106,7 +106,7 @@ export default function Footer() {
 
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-zinc-500">
           <p>
-            © {new Date().getFullYear()} DUS Global Music. All rights reserved. Sample showcase items are clearly labeled and replaceable via Admin.
+            © {new Date().getFullYear()} DUS STUDIOS LTD. All rights reserved. Sample showcase items are clearly labeled and replaceable via Admin.
           </p>
           <div className="flex items-center gap-5">
             <Link to="/about" className="hover:text-zinc-300 transition">

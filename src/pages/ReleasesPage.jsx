@@ -31,8 +31,8 @@ export default function ReleasesPage() {
   return (
     <div className="pt-28 pb-20 min-h-screen bg-[#07070b]">
       <SEO
-        title="Music Releases & Albums | DUS Global Music"
-        description="Explore the latest singles, EPs, and curated tracks on YouTube and Spotify from DUS Global Music."
+        title="Music Releases & Albums | DUS STUDIOS LTD"
+        description="Explore the latest singles, EPs, and curated tracks on YouTube and Spotify from DUS STUDIOS LTD."
       />
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-14">
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6">

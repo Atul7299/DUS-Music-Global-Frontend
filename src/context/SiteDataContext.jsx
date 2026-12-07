@@ -25,7 +25,10 @@ export function SiteDataProvider({ children }) {
           artists: home.artists || [],
           services: home.services || [],
           videos: home.videos || [],
-          bhajans: home.bhajans || [],
+          bhajans:
+            Array.isArray(home.bhajans) && home.bhajans.length > 0
+              ? home.bhajans
+              : FALLBACK_SITE_DATA.bhajans,
         });
       }
     } catch (err) {

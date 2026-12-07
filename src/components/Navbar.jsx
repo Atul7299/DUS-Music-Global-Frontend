@@ -40,7 +40,7 @@ export default function Navbar() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
         <Link
           to="/"
-          aria-label="DUS Global Music Home"
+          aria-label="DUS STUDIOS LTD Home"
           className="flex items-center gap-3 group shrink-0"
         >
           <BrandLogo variant="white" className="h-10 sm:h-11 w-auto transition-transform duration-300 group-hover:scale-105" />

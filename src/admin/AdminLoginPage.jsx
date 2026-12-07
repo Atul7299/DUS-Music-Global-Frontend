@@ -34,7 +34,7 @@ export default function AdminLoginPage() {
 
   return (
     <div className="min-h-screen bg-[#07070b] flex items-center justify-center p-4 relative overflow-hidden">
-      <SEO title="Admin Login | DUS Global Music" />
+      <SEO title="Admin Login | DUS STUDIOS LTD" />
       <div className="absolute -top-40 left-1/2 -translate-x-1/2 w-[540px] h-[340px] bg-violet-600/20 blur-[140px] pointer-events-none" />
 
       <div className="relative z-10 w-full max-w-md glass-card rounded-3xl p-8 space-y-6 border border-violet-500/30 shadow-glow">
@@ -43,7 +43,7 @@ export default function AdminLoginPage() {
           <div>
             <h1 className="font-display text-2xl font-bold text-white">Label Admin Portal</h1>
             <p className="text-xs text-zinc-400 mt-1">
-              Sign in with your administrator credentials to manage DUS Global Music.
+              Sign in with your administrator credentials to manage DUS STUDIOS LTD.
             </p>
           </div>
         </div>

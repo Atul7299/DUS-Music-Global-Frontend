@@ -47,7 +47,7 @@ export default function DistributionForm() {
             Music Distribution Enquiry
           </h3>
           <p className="text-xs text-zinc-400">
-            Submit your track or demo for global release review with DUS Global Music.
+            Submit your track or demo for global release review with DUS STUDIOS LTD.
           </p>
         </div>
       </div>

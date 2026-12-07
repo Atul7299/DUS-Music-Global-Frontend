@@ -12,7 +12,7 @@ export default function ShortsPage() {
   return (
     <div className="pt-28 pb-20 min-h-screen bg-[#07070b]">
       <SEO
-        title="Trending Music Shorts | DUS Global Music"
+        title="Trending Music Shorts | DUS STUDIOS LTD"
         description="Experience the Music. Feel the Moments. Hover to preview with sound and click to open on YouTube."
       />
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">

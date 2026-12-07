@@ -71,7 +71,7 @@ export default function ContactSection() {
             Get In Touch
           </span>
           <h2 className="font-display text-3xl sm:text-5xl font-extrabold text-white mt-2">
-            CONNECT WITH DUS GLOBAL MUSIC
+            CONNECT WITH DUS STUDIOS LTD
           </h2>
           <p className="text-zinc-400 mt-3">
             Reach out for studio bookings, production collaborations, artist management, or label enquiries.
@@ -83,7 +83,7 @@ export default function ContactSection() {
           <div className="lg:col-span-5 space-y-6">
             <div className="glass-card rounded-3xl p-7 space-y-6">
               <div>
-                <p className="font-display text-2xl font-bold text-white">DUS Global Music</p>
+                <p className="font-display text-2xl font-bold text-white">DUS STUDIOS LTD</p>
                 <p className="text-xs uppercase tracking-widest text-violet-400 mt-1">
                   Music Label & Music Production Company
                 </p>
@@ -138,7 +138,7 @@ export default function ContactSection() {
                 </a>
                 <a
                   href={`https://wa.me/${whatsappClean}?text=${encodeURIComponent(
-                    'Hello DUS Global Music, I would like to enquire about your music label and production services.'
+                    'Hello DUS STUDIOS LTD, I would like to enquire about your music label and production services.'
                   )}`}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -164,7 +164,7 @@ export default function ContactSection() {
                 </a>
               </div>
               <iframe
-                title="DUS Global Music Lucknow Location Map"
+                title="DUS STUDIOS LTD Lucknow Location Map"
                 src="https://www.google.com/maps?q=Indira+Nagar,+Lucknow,+Uttar+Pradesh+226015&output=embed"
                 className="w-full h-56 border-0 grayscale contrast-125 opacity-90"
                 loading="lazy"
@@ -179,7 +179,7 @@ export default function ContactSection() {
               Send an Enquiry
             </h3>
             <p className="text-sm text-zinc-400 mb-6">
-              Submissions are saved directly for the DUS Global Music team.
+              Submissions are saved directly for the DUS STUDIOS LTD team.
             </p>
 
             {status.text && (

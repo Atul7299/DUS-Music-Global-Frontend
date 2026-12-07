@@ -31,7 +31,7 @@ export default function AboutSection() {
 
   const overview =
     seo.aboutOverview ||
-    'DUS Global Music is a modern music label and music production company based in Indira Nagar, Lucknow. Built for independent voices, regional storytellers, and visionary composers, we unite studio craft with worldwide digital distribution.';
+    'DUS STUDIOS LTD is a modern music label and music production company based in Indira Nagar, Lucknow. Built for independent voices, regional storytellers, and visionary composers, we unite studio craft with worldwide digital distribution.';
 
   const vision =
     seo.aboutVision ||
@@ -59,7 +59,7 @@ export default function AboutSection() {
           >
             <span className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.22em] text-violet-400">
               <Radio className="w-3.5 h-3.5" />
-              About DUS Global Music
+              About DUS STUDIOS LTD
             </span>
             <h2 className="font-display text-3xl sm:text-5xl font-extrabold text-white leading-tight">
               CRAFTING SOUND. BUILDING CAREERS.
@@ -107,7 +107,7 @@ export default function AboutSection() {
         <div>
           <div className="flex items-center gap-2 mb-6">
             <Sparkles className="w-4 h-4 text-violet-400" />
-            <h3 className="font-display text-2xl font-bold text-white">Why Choose DUS Global Music</h3>
+            <h3 className="font-display text-2xl font-bold text-white">Why Choose DUS STUDIOS LTD</h3>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
             {WHY_CHOOSE_US.map((item, idx) => (

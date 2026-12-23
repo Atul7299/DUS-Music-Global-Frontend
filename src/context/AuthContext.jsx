@@ -1,5 +1,6 @@
 import { createContext, useContext, useEffect, useState } from 'react';
 import { authService } from '../services/authService';
+import { localAuth } from '../services/localStore';
 
 const AuthContext = createContext(null);
 
@@ -17,7 +18,7 @@ export function AuthProvider({ children }) {
       .me()
       .then((res) => setUser(res.user))
       .catch(() => {
-        localStorage.removeItem('dus_admin_token');
+        localAuth.logout();
         setUser(null);
       })
       .finally(() => setLoading(false));
@@ -31,7 +32,7 @@ export function AuthProvider({ children }) {
   };
 
   const logout = () => {
-    localStorage.removeItem('dus_admin_token');
+    localAuth.logout();
     setUser(null);
   };
 

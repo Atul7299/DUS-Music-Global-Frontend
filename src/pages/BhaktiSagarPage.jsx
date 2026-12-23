@@ -110,6 +110,7 @@ export default function BhaktiSagarPage() {
   return (
     <div className="min-h-screen bg-[#07070b] pt-28 pb-20 relative overflow-hidden">
       <SEO
+        pageKey="bhaktiSagar"
         title="DUS Bhakti Sagar — Bhajans, Kirtan & Maharaj Ji | DUS STUDIOS LTD"
         description="Search and listen to devotional bhajans by Pandit Pradeep Mishra Ji, Aniruddhacharya Ji Maharaj, Jaya Kishori Ji, Indresh Upadhyay Ji, Hariharan, Jubin Nautiyal, Pawan Singh, and Khesari Lal Yadav."
       />

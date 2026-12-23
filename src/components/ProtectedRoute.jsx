@@ -1,9 +1,9 @@
-import { Navigate, useLocation } from 'react-router-dom';
+import { Navigate } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
+import AdminLoginPage from '../admin/AdminLoginPage';
 
 export default function ProtectedRoute({ children, roles = ['admin', 'editor'] }) {
   const { user, loading, isAuthenticated } = useAuth();
-  const location = useLocation();
 
   if (loading) {
     return (
@@ -16,8 +16,9 @@ export default function ProtectedRoute({ children, roles = ['admin', 'editor'] }
     );
   }
 
+  // Show the login form directly at /admin (or any /admin/* route) when signed out
   if (!isAuthenticated) {
-    return <Navigate to="/admin/login" state={{ from: location }} replace />;
+    return <AdminLoginPage stayOnCurrentRoute />;
   }
 
   if (roles.length && !roles.includes(user?.role)) {

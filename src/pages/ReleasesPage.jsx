@@ -31,6 +31,7 @@ export default function ReleasesPage() {
   return (
     <div className="pt-28 pb-20 min-h-screen bg-[#07070b]">
       <SEO
+        pageKey="releases"
         title="Music Releases & Albums | DUS STUDIOS LTD"
         description="Explore the latest singles, EPs, and curated tracks on YouTube and Spotify from DUS STUDIOS LTD."
       />

@@ -10,6 +10,8 @@ import {
   Inbox,
   Send,
   Image as ImageIcon,
+  Plus,
+  Search,
 } from 'lucide-react';
 import { adminService } from '../services/adminService';
 
@@ -34,10 +36,10 @@ export default function AdminDashboardPage() {
 
   const counts = stats?.counts || {};
   const cards = [
-    { label: 'Artists', value: counts.artists ?? 0, icon: Users, to: '/admin/artists' },
-    { label: 'DUS Bhakti Sagar', value: counts.bhajans ?? 0, icon: Music, to: '/admin/bhakti-sagar' },
     { label: 'Songs', value: counts.songs ?? 0, icon: Music, to: '/admin/catalog' },
     { label: 'Albums', value: counts.albums ?? 0, icon: Disc3, to: '/admin/catalog' },
+    { label: 'DUS Bhakti Sagar', value: counts.bhajans ?? 0, icon: Music, to: '/admin/bhakti-sagar' },
+    { label: 'Artists', value: counts.artists ?? 0, icon: Users, to: '/admin/artists' },
     { label: 'Music Shorts', value: counts.shorts ?? 0, icon: Flame, to: '/admin/media-videos' },
     { label: 'Music Videos', value: counts.videos ?? 0, icon: Film, to: '/admin/media-videos' },
     { label: 'Services', value: counts.services ?? 0, icon: Briefcase, to: '/admin/services' },
@@ -60,11 +62,27 @@ export default function AdminDashboardPage() {
 
   return (
     <div className="space-y-8">
-      <div>
-        <h1 className="font-display text-3xl font-bold text-white">Dashboard Overview</h1>
-        <p className="text-sm text-zinc-400 mt-1">
-          Live catalog counts, incoming artist distribution requests, and label enquiries.
-        </p>
+      <div className="flex flex-wrap items-center justify-between gap-4">
+        <div>
+          <h1 className="font-display text-3xl font-bold text-white">Dashboard Overview</h1>
+          <p className="text-sm text-zinc-400 mt-1">
+            Manage website SEO, add new songs & releases, and monitor incoming requests.
+          </p>
+        </div>
+        <div className="flex flex-wrap items-center gap-2.5">
+          <Link
+            to="/admin/catalog?add=song"
+            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-gradient-to-r from-violet-600 to-fuchsia-600 hover:from-violet-500 hover:to-fuchsia-500 text-xs font-semibold text-white shadow-glow transition"
+          >
+            <Plus className="w-4 h-4" /> Add New Song
+          </Link>
+          <Link
+            to="/admin/seo"
+            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-white/5 hover:bg-white/10 border border-violet-400/35 text-xs font-semibold text-violet-200 transition"
+          >
+            <Search className="w-4 h-4" /> SEO Control Center
+          </Link>
+        </div>
       </div>
 
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">

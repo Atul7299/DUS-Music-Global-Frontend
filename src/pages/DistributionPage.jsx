@@ -6,6 +6,7 @@ export default function DistributionPage() {
   return (
     <div className="pt-28 pb-20 min-h-screen bg-[#07070b]">
       <SEO
+        pageKey="distribute"
         title="Join Our Label & Music Distribution | DUS STUDIOS LTD"
         description="Submit your track for worldwide digital music distribution and A&R review with DUS STUDIOS LTD."
       />

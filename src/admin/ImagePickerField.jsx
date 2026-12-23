@@ -19,9 +19,10 @@ export default function ImagePickerField({ label, value, onChange, category = 'g
       const asset = await adminService.uploadMedia(formData);
       onChange(asset.url);
     } catch (err) {
-      setError(err.response?.data?.message || 'Upload failed');
+      setError(err.response?.data?.message || err.message || 'Upload failed');
     } finally {
       setUploading(false);
+      e.target.value = '';
     }
   };
 

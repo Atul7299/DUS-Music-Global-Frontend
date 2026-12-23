@@ -11,7 +11,7 @@ import ContactSection from '../components/ContactSection';
 export default function HomePage() {
   return (
     <>
-      <SEO />
+      <SEO pageKey="home" />
       <HeroSlider />
       <TrendingShorts />
       <LatestReleases limit={6} showViewAll />

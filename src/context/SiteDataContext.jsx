@@ -1,6 +1,8 @@
 import { createContext, useContext, useEffect, useState, useCallback } from 'react';
 import { publicService } from '../services/publicService';
-import { DEFAULT_SEO, FALLBACK_SITE_DATA } from '../data/fallbackSiteData';
+import { isRemoteBackendEnabled } from '../services/api';
+import { DEFAULT_SEO_EXTENDED, getSiteData } from '../services/localStore';
+import { FALLBACK_SITE_DATA } from '../data/fallbackSiteData';
 
 const SiteDataContext = createContext({
   data: FALLBACK_SITE_DATA,
@@ -9,16 +11,23 @@ const SiteDataContext = createContext({
 });
 
 export function SiteDataProvider({ children }) {
-  const [data, setData] = useState(FALLBACK_SITE_DATA);
-  const [loading, setLoading] = useState(true);
+  const [data, setData] = useState(() => getSiteData());
+  const [loading, setLoading] = useState(isRemoteBackendEnabled());
 
   const refresh = useCallback(async () => {
+    const localSnapshot = getSiteData();
+    setData(localSnapshot);
+
+    if (!isRemoteBackendEnabled()) {
+      setLoading(false);
+      return;
+    }
+
     try {
       const home = await publicService.getHomeData();
-      // Guard against SPA HTML rewrites returning a string when no backend is attached
       if (home && typeof home === 'object' && Array.isArray(home.songs)) {
         setData({
-          seo: { ...DEFAULT_SEO, ...(home.seo || {}) },
+          seo: { ...DEFAULT_SEO_EXTENDED, ...(home.seo || {}) },
           shorts: home.shorts || [],
           songs: home.songs || [],
           albums: home.albums || [],
@@ -32,7 +41,7 @@ export function SiteDataProvider({ children }) {
         });
       }
     } catch (err) {
-      console.warn('[SiteData] Using fallback catalog data while API is offline:', err.message);
+      console.warn('[SiteData] Using local catalog data:', err.message);
     } finally {
       setLoading(false);
     }

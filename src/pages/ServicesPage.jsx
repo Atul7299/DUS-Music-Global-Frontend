@@ -6,6 +6,7 @@ export default function ServicesPage() {
   return (
     <div className="pt-20 min-h-screen bg-[#07070b]">
       <SEO
+        pageKey="services"
         title="Music Label & Production Services | DUS STUDIOS LTD"
         description="Music distribution, artist management, music production, promotion, recording & mixing, and video production by DUS STUDIOS LTD."
       />

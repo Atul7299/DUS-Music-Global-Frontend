@@ -15,6 +15,7 @@ import {
   X,
 } from 'lucide-react';
 import BrandLogo from '../components/BrandLogo';
+import SEO from '../components/SEO';
 import { useAuth } from '../context/AuthContext';
 
 const ADMIN_NAV = [
@@ -36,11 +37,12 @@ export default function AdminLayout() {
 
   const handleLogout = () => {
     logout();
-    navigate('/admin/login');
+    navigate('/admin');
   };
 
   return (
     <div className="min-h-screen bg-[#07070b] text-white flex">
+      <SEO title="Admin Panel | DUS STUDIOS LTD" robots="noindex, nofollow" />
       {/* Mobile Sidebar Backdrop */}
       {sidebarOpen && (
         <div
